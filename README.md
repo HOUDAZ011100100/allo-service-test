@@ -94,3 +94,4 @@ docker compose exec backend php artisan test
 - `compose.dev.yaml`: development reloads
 - `Allo-Service-backend/`: Laravel API, migrations, seeders, PHP image
 - `Allo-Service-frontend/`: React app, Nginx proxy, Node image
+
